@@ -1,0 +1,1108 @@
+Quantity: 152
+
+/0
+Name: Empty;
+Only Once: 0
+Need: (0)
+Upg Type: 0
+Quantity: 0;
+
+/1
+Name: Hit Points +1;
+Only Once: 0
+Need: (0)
+Upg Type: 1
+Quantity: 1;
+
+/2
+Name: Hit Points +2;
+Only Once: 0
+Need: (0)
+Upg Type: 1
+Quantity: 2;
+
+/3
+Name: Hit Points +3;
+Only Once: 0
+Need: (0)
+Upg Type: 1
+Quantity: 3;
+
+/4
+Name: Attack +1;
+Only Once: 0
+Need: (0)
+Upg Type: 2
+Quantity: 1;
+
+/5
+Name: Attack +2;
+Only Once: 0
+Need: (0)
+Upg Type: 2
+Quantity: 2;
+
+/6
+Name: Attack +3;
+Only Once: 0
+Need: (0)
+Upg Type: 2
+Quantity: 3;
+
+/7
+Name: Counterattack +1;
+Only Once: 0
+Need: (0)
+Upg Type: 3
+Quantity: 1;
+
+/8
+Name: Counterattack +2;
+Only Once: 0
+Need: (0)
+Upg Type: 3
+Quantity: 2;
+
+/9
+Name: Counterattack +3;
+Only Once: 0
+Need: (0)
+Upg Type: 3
+Quantity: 3;
+
+/10
+Name: Defense +1;
+Only Once: 0
+Need: (0)
+Upg Type: 4
+Quantity: 1;
+
+/11
+Name: Defense +2;
+Only Once: 0
+Need: (0)
+Upg Type: 4
+Quantity: 2;
+
+/12
+Name: Defense +3;
+Only Once: 0
+Need: (0)
+Upg Type: 4
+Quantity: 3;
+
+/13
+Name: Ranged Defense +1;
+Only Once: 0
+Need: (0)
+Upg Type: 5
+Quantity: 1;
+
+/14
+Name: Ranged Defense +2;
+Only Once: 0
+Need: (0)
+Upg Type: 5
+Quantity: 2;
+
+/15
+Name: Ranged Defense +3;
+Only Once: 0
+Need: (0)
+Upg Type: 5
+Quantity: 3;
+
+/16
+Name: Resistance +1;
+Only Once: 0
+Need: (0)
+Upg Type: 6
+Quantity: 1;
+
+/17
+Name: Resistance +2;
+Only Once: 0
+Need: (0)
+Upg Type: 6
+Quantity: 2;
+
+/18
+Name: Resistance +3;
+Only Once: 0
+Need: (0)
+Upg Type: 6
+Quantity: 3;
+
+/19
+Name: Speed +1;
+Only Once: 0
+Need: (0)
+Upg Type: 7
+Quantity: 1;
+
+/20
+Name: Ranged Attack +1;
+Only Once: 0
+Need: (0)
+Upg Type: 8
+Quantity: 1;
+
+/21
+Name: Ranged Attack +2;
+Only Once: 0
+Need: (0)
+Upg Type: 8
+Quantity: 2;
+
+/22
+Name: Ranged Attack +3;
+Only Once: 0
+Need: (0)
+Upg Type: 8
+Quantity: 3;
+
+/23
+Name: Range +1;
+Only Once: 0
+Need: (0)
+Upg Type: 9
+Quantity: 1;
+
+/24
+Name: Range +2;
+Only Once: 0
+Need: (0)
+Upg Type: 9
+Quantity: 2;
+
+/25
+Name: Hit Points +4;
+Only Once: 0
+Need: (0)
+Upg Type: 1
+Quantity: 4;
+
+/26
+Name: Healing +1;
+Only Once: 0
+Need: (24)
+Upg Type: 24
+Quantity: 1;
+
+/27
+Name: Ammo +1;
+Only Once: 0
+Need: (0)
+Upg Type: 10
+Quantity: 1;
+
+/28
+Name: Ammo +2;
+Only Once: 0
+Need: (0)
+Upg Type: 10
+Quantity: 2;
+
+/29
+Name: Ammo +3;
+Only Once: 0
+Need: (0)
+Upg Type: 10
+Quantity: 3;
+
+/30
+Name: Stamina +1;
+Only Once: 0
+Need: (0)
+Upg Type: 11
+Quantity: 1;
+
+/31
+Name: Stamina +2;
+Only Once: 0
+Need: (0)
+Upg Type: 11
+Quantity: 2;
+
+/32
+Name: Stamina +3;
+Only Once: 0
+Need: (0)
+Upg Type: 11
+Quantity: 3;
+
+/33
+Name: Morale +1;
+Only Once: 0
+Need: (0)
+Upg Type: 12
+Quantity: 1;
+
+/34
+Name: Morale +2;
+Only Once: 0
+Need: (0)
+Upg Type: 12
+Quantity: 2;
+
+/35
+Name: Morale +3;
+Only Once: 0
+Need: (0)
+Upg Type: 12
+Quantity: 3;
+
+/36
+Name: Health +1;
+Only Once: 0
+Need: (0)
+Upg Type: 1
+Quantity: 1
+
+Upg Type: 11
+Quantity: 1;
+
+/37
+Name: Health +2;
+Only Once: 0
+Need: (0)
+Upg Type: 1
+Quantity: 2
+
+Upg Type: 11
+Quantity: 2;
+
+/38
+Name: Strength +1;
+Only Once: 0
+Need: (0)
+Upg Type: 2
+Quantity: 1
+
+Upg Type: 3
+Quantity: 1;
+
+/39
+Name: Strength +2;
+Only Once: 0
+Need: (0)
+Upg Type: 2
+Quantity: 2
+
+Upg Type: 3
+Quantity: 2;
+
+/40
+Name: Armor +1;
+Only Once: 0
+Need: (0)
+Upg Type: 4
+Quantity: 1
+
+Upg Type: 5
+Quantity: 1;
+
+/41
+Name: Armor +2;
+Only Once: 0
+Need: (0)
+Upg Type: 4
+Quantity: 2
+
+Upg Type: 5
+Quantity: 2;
+
+/42
+Name: Willpower +1;
+Only Once: 0
+Need: (0)
+Upg Type: 6
+Quantity: 1
+
+Upg Type: 12
+Quantity: 1;
+
+/43
+Name: Willpower +2;
+Only Once: 0
+Need: (0)
+Upg Type: 6
+Quantity: 2
+
+Upg Type: 12
+Quantity: 2;
+
+/44
+Name: Flying;
+Only Once: 0
+Need: (0)
+Upg Type: 14
+Quantity: 1;
+
+/45
+Name: Floating;
+Only Once: 0
+Need: (0)
+Upg Type: 15
+Quantity: 1;
+
+/46
+Name: First Strike;
+Only Once: 0
+Need: (0)
+Upg Type: 16
+Quantity: 1;
+
+/47
+Name: Armorpiercing Shot;
+Only Once: 0
+Need: (0)
+Upg Type: 17
+Quantity: 1;
+
+/48
+Name: Indefatigability;
+Only Once: 0
+Need: (0)
+Upg Type: 18
+Quantity: 1;
+
+/49
+Name: Intrepidity;
+Only Once: 0
+Need: (0)
+Upg Type: 19
+Quantity: 1;
+
+/50
+Name: Double Shot;
+Only Once: 1
+Need: (0)
+Upg Type: 20
+Quantity: 5;
+
+/51
+Name: Recuperation +1;
+Only Once: 0
+Need: (0)
+Upg Type: 21
+Quantity: 1;
+
+/52
+Name: Meditation;
+Only Once: 0
+Need: (0)
+Upg Type: 22
+Quantity: 1;
+
+/53
+Name: Collect Ammo;
+Only Once: 1
+Need: (0)
+Upg Type: 23
+Quantity: 3;
+
+/54
+Name: Healing;
+Only Once: 0
+Need: (0)
+Upg Type: 24
+Quantity: 3;
+
+/55
+Name: Berserker;
+Only Once: 0
+Need: (0)
+Upg Type: 25
+Quantity: 2;
+
+/56
+Name: Agility;
+Only Once: 0
+Need: (0)
+Upg Type: 26
+Quantity: 1;
+
+/57
+Name: Magic Strike;
+Only Once: 0
+Need: (0)
+Upg Type: 27
+Quantity: 1;
+
+/58
+Name: Magic Shot;
+Only Once: 0
+Need: (0)
+Upg Type: 28
+Quantity: 1;
+
+/59
+Name: Forced March;
+Only Once: 1
+Need: (0)
+Upg Type: 29
+Quantity: 3;
+
+/60
+Name: Spell Immunity;
+Only Once: 0
+Need: (0)
+Upg Type: 30
+Quantity: 1;
+
+/61
+Name: Lesser Undead;
+Only Once: 1
+Need: (0)
+Upg Type: 13
+Quantity: 1
+
+Upg Type: 19
+Quantity: 1
+
+Upg Type: 18
+Quantity: 1
+
+Upg Type: 42
+Quantity: 1;
+
+/62
+Name: Forest Knowledge;
+Only Once: 1
+Need: (0)
+Upg Type: 32
+Quantity: 8;
+
+/63
+Name: Hills Knowledge;
+Only Once: 1
+Need: (0)
+Upg Type: 33
+Quantity: 8;
+
+/64
+Name: Swamp Knowledge;
+Only Once: 1
+Need: (0)
+Upg Type: 34
+Quantity: 8;
+
+/65
+Name: First Aid;
+Only Once: 0
+Need: (0)
+Upg Type: 35
+Quantity: 1;
+
+/66
+Name: Healing;
+Only Once: 1
+Need: (0)
+Upg Type: 24
+Quantity: 4;
+
+/67
+Name: Charge;
+Only Once: 1
+Need: (0)
+Upg Type: 37
+Quantity: 1;
+
+/68
+Name: Does not fight;
+Only Once: 1
+Need: (0)
+Upg Type: 38
+Quantity: 1;
+
+/69
+Name: Armorpiercing Strike;
+Only Once: 1
+Need: (0)
+Upg Type: 39
+Quantity: 1;
+
+/70
+Name: Stunning Blow;
+Only Once: 0
+Need: (0)
+Upg Type: 40
+Quantity: 1;
+
+/71
+Name: Poison Attack;
+Only Once: 0
+Need: (0)
+Upg Type: 41
+Quantity: 1;
+
+/72
+Name: Poison Immunity;
+Only Once: 1
+Need: (0)
+Upg Type: 42
+Quantity: 1;
+
+/73
+Name: Hex;
+Only Once: 1
+Need: (0)
+Upg Type: 43
+Quantity: 4;
+
+/74
+Name: Steal Ammo;
+Only Once: 1
+Need: (0)
+Upg Type: 44
+Quantity: 3;
+
+/75
+Name: Damage Armor;
+Only Once: 1
+Need: (0)
+Upg Type: 45
+Quantity: 3;
+
+/76
+Name: Petrification;
+Only Once: 1
+Need: (0)
+Upg Type: 46
+Quantity: 4;
+
+/77
+Name: Web;
+Only Once: 1
+Need: (0)
+Upg Type: 47
+Quantity: 6;
+
+/78
+Name: Poison Bite;
+Only Once: 1
+Need: (0)
+Upg Type: 41
+Quantity: 2;
+
+/79
+Name: Necrophagy;
+Only Once: 1
+Need: (0)
+Upg Type: 49
+Quantity: 10;
+
+/80
+Name: Intimidation;
+Only Once: 0
+Need: (0)
+Upg Type: 50
+Quantity: 1;
+
+/81
+Name: Crippling Strike;
+Only Once: 1
+Need: (0)
+Upg Type: 51
+Quantity: 1;
+
+/82
+Name: Damage Weapon;
+Only Once: 1
+Need: (0)
+Upg Type: 52
+Quantity: 3;
+
+/83
+Name: Parry;
+Only Once: 1
+Need: (0)
+Upg Type: 53
+Quantity: 2;
+
+/84
+Name: Forager;
+Only Once: 0
+Need: (0)
+Upg Type: 54
+Quantity: 4;
+
+/85
+Name: Parry +2;
+Only Once: 0
+Need: (53)
+Upg Type: 53
+Quantity: 2;
+
+/86
+Name: Marauder 10;
+Only Once: 0
+Need: (0)
+Upg Type: 56
+Quantity: 10;
+
+/87
+Name: Marauder 15;
+Only Once: 0
+Need: (0)
+Upg Type: 56
+Quantity: 15;
+
+/88
+Name: Plunderer 10;
+Only Once: 0
+Need: (0)
+Upg Type: 58
+Quantity: 10;
+
+/89
+Name: Crushing Blow;
+Only Once: 1
+Need: (0)
+Upg Type: 59
+Quantity: 4;
+
+/90
+Name: Fire Arrows;
+Only Once: 1
+Need: (0)
+Upg Type: 60
+Quantity: 2;
+
+/91
+Name: Fire Arrows +1;
+Only Once: 0
+Need: (60)
+Upg Type: 60
+Quantity: 1;
+
+/92
+Name: Become a Spearman;
+Only Once: 1
+Need: (0)
+Upg Type: 62
+Quantity: 3;
+
+/93
+Name: Berserker +1;
+Only Once: 0
+Need: (25)
+Upg Type: 25
+Quantity: 1;
+
+/94
+Name: Healing;
+Only Once: 1
+Need: (0)
+Upg Type: 24
+Quantity: 7;
+
+/95
+Name: Berserker;
+Only Once: 1
+Need: (0)
+Upg Type: 25
+Quantity: 5;
+
+/96
+Name: First Aid;
+Only Once: 0
+Need: (0)
+Upg Type: 35
+Quantity: 3;
+
+/97
+Name: Regeneration;
+Only Once: 1
+Need: (0)
+Upg Type: 48
+Quantity: 3;
+
+/98
+Name: Regeneration +1;
+Only Once: 0
+Need: (0)
+Upg Type: 48
+Quantity: 1;
+
+/99
+Name: Siege;
+Only Once: 1
+Need: (0)
+Upg Type: 55
+Quantity: 2;
+
+/100
+Name: Siege +1;
+Only Once: 0
+Need: (0)
+Upg Type: 55
+Quantity: 1;
+
+/101
+Name: Siege;
+Only Once: 1
+Need: (0)
+Upg Type: 55
+Quantity: 3;
+
+/102
+Name: Soul Stealing;
+Only Once: 1
+Need: (0)
+Upg Type: 57
+Quantity: 5;
+
+/103
+Name: Smite Evil;
+Only Once: 1
+Need: (0)
+Upg Type: 61
+Quantity: 1;
+
+/104
+Name: Trample +2;
+Only Once: 1
+Need: (0)
+Upg Type: 63
+Quantity: 2;
+
+/105
+Name: Trample;
+Only Once: 1
+Need: (0)
+Upg Type: 63
+Quantity: 15;
+
+/106
+Name: Cause Disease;
+Only Once: 0
+Need: (0)
+Upg Type: 80
+Quantity: 1;
+
+/107
+Name: Attack All Enemies;
+Only Once: 1
+Need: (0)
+Upg Type: 65
+Quantity: 1;
+
+/108
+Name: Round Attack;
+Only Once: 1
+Need: (0)
+Upg Type: 66
+Quantity: 4;
+
+/109
+Name: Roots;
+Only Once: 0
+Need: (0)
+Upg Type: 67
+Quantity: 3;
+
+/110
+Name: First Aid;
+Only Once: 0
+Need: (0)
+Upg Type: 35
+Quantity: 6;
+
+/111
+Name: Trample;
+Only Once: 1
+Need: (0)
+Upg Type: 63
+Quantity: 10;
+
+/112
+Name: Bloodsucker;
+Only Once: 1
+Need: (0)
+Upg Type: 68
+Quantity: 50;
+
+/113
+Name: Intimidation;
+Only Once: 1
+Need: (0)
+Upg Type: 50
+Quantity: 3;
+
+/114
+Name: Heavy Missiles;
+Only Once: 1
+Need: (0)
+Upg Type: 69
+Quantity: 3;
+
+/115
+Name: Curse Spell;
+Only Once: 1
+Need: (0)
+Upg Type: 2010
+Quantity: 1;
+
+/116
+Name: Vulnerability Spell;
+Only Once: 1
+Need: (0)
+Upg Type: 2021
+Quantity: 1;
+
+/117
+Name: Fireball Spell;
+Only Once: 1
+Need: (0)
+Upg Type: 2023
+Quantity: 4;
+
+/118
+Name: Bless Spell;
+Only Once: 1
+Need: (0)
+Upg Type: 2011
+Quantity: 1;
+
+/119
+Name: Exorcism Spell;
+Only Once: 1
+Need: (0)
+Upg Type: 2038
+Quantity: 2;
+
+/120
+Name: Air Shield Spell;
+Only Once: 1
+Need: (0)
+Upg Type: 2009
+Quantity: 1;
+
+/121
+Name: Fear Spell;
+Only Once: 1
+Need: (0)
+Upg Type: 2013
+Quantity: 1;
+
+/122
+Name: Raise Skeleton Spell;
+Only Once: 1
+Need: (0)
+Upg Type: 2014
+Quantity: 2;
+
+/123
+Name: Inspiration Spell;
+Only Once: 1
+Need: (0)
+Upg Type: 2003
+Quantity: 1;
+
+/124
+Name: Summon Imp Spell;
+Only Once: 1
+Need: (0)
+Upg Type: 2019
+Quantity: 1;
+
+/125
+Name: Dispel Spell;
+Only Once: 1
+Need: (0)
+Upg Type: 2016
+Quantity: 1;
+
+/126
+Name: Life Drain Spell;
+Only Once: 1
+Need: (0)
+Upg Type: 2057
+Quantity: 3;
+
+/127
+Name: Precise Strike +1;
+Only Once: 1
+Need: (0)
+Upg Type: 76
+Quantity: 1;
+
+/128
+Name: Precise Shot +1;
+Only Once: 1
+Need: (0)
+Upg Type: 77
+Quantity: 1;
+
+/129
+Name: Precise Strike 2;
+Only Once: 1
+Need: (0)
+Upg Type: 76
+Quantity: 2;
+
+/130
+Name: Precise Shot 2;
+Only Once: 1
+Need: (0)
+Upg Type: 77
+Quantity: 2;
+
+/131
+Name: Soul Stealing +1;
+Only Once: 0
+Need: (57)
+Upg Type: 57
+Quantity: 1;
+
+/132
+Name: Poison Shot +1;
+Only Once: 0
+Need: (0)
+Upg Type: 78
+Quantity: 1;
+
+/133
+Name: Poison Strike;
+Only Once: 1
+Need: (0)
+Upg Type: 41
+Quantity: 4;
+
+/134
+Name: Collect Ammo;
+Only Once: 1
+Need: (0)
+Upg Type: 23
+Quantity: 1;
+
+/135
+Name: Astral Energy Spell;
+Only Once: 1
+Need: (0)
+Upg Type: 2017
+Quantity: 2;
+
+/136
+Name: Raise Zombie Spell;
+Only Once: 1
+Need: (0)
+Upg Type: 2015
+Quantity: 2;
+
+/137
+Name: Master of the Undead;
+Only Once: 1
+Need: (0)
+Upg Type: 64
+Quantity: 1;
+
+/138
+Name: Haste Spell;
+Only Once: 1
+Need: (0)
+Upg Type: 2008
+Quantity: 2;
+
+/139
+Name: Slow Spell;
+Only Once: 1
+Need: (0)
+Upg Type: 2007
+Quantity: 1;
+
+/140
+Name: Poison +1;
+Only Once: 0
+Need: (0)
+Upg Type: 41
+Quantity: 1;
+
+/141
+Name: Restoration Spell;
+Only Once: 1
+Need: (0)
+Upg Type: 2037
+Quantity: 3;
+
+/142
+Name: Word of Power Spell;
+Only Once: 1
+Need: (0)
+Upg Type: 2052
+Quantity: 4;
+
+/143
+Name: Resurrection Spell;
+Only Once: 1
+Need: (0)
+Upg Type: 2049
+Quantity: 4;
+
+/144
+Name: Mass Curse Spell;
+Only Once: 1
+Need: (0)
+Upg Type: 2056
+Quantity: 4;
+
+/145
+Name: Petrification;
+Only Once: 1
+Need: (0)
+Upg Type: 46
+Quantity: 6;
+
+/146
+Name: Petrification +1;
+Only Once: 0
+Need: (0)
+Upg Type: 46
+Quantity: 1
+
+Upg Type: 8
+Quantity: 1;
+
+/147
+Name: Poison Flesh;
+Only Once: 1
+Need: (0)
+Upg Type: 96
+Quantity: 2;
+
+/148
+Name: Poison Flesh +1;
+Only Once: 0
+Need: (0)
+Upg Type: 96
+Quantity: 1;
+
+/149
+Name: Energy Control;
+Only Once: 1
+Need: (0)
+Upg Type: 95
+Quantity: 2;
+
+/150
+Name: Energy Control +1;
+Only Once: 0
+Need: (0)
+Upg Type: 95
+Quantity: 1;
+
+/151
+Name: Poison Shot;
+Only Once: 1
+Need: (0)
+Upg Type: 78
+Quantity: 2;
+
+/152
+Name: Reincarnation;
+Only Once: 1
+Need: (0)
+Upg Type: 97
+Quantity: 1;
