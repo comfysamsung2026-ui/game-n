@@ -1,0 +1,164 @@
+//new1
+//кр0,кр1["Крепосной","Крестьянин"]
+{
+        {
+        "id": 0,//new
+        "name": ["None","Minimal"],
+        "Level": [1,1.15],//new
+        "ai": 6,
+        "faction": "None",
+        "growth": 1,
+        "place": "None",
+        "short": ["000","001"],
+"stats":{
+/*30*/  "Life": 30,
+/*8*/   "Attack": 8,
+/*10*/  "CounterAttack": 10,
+/*0*/   "Defence": 0,
+/*0*/   "RangedDefence": 0,
+/*0*/   "Resist": 0,
+/*2/    "Speed": 2,//base
+/*16*/  "Stamina": 16,//new
+/*16*/  "Morale": 16,//new
+/*8*/   "Exp": 8,//new
+/*50*/  "ExpMod": 50,//new
+/*10*/  "GoldPrice": 10,//new
+/*0*/   "GemPrice": 0,
+/*1*/   "GoldPayment": 1,//new
+/*0*/   "GemPayment": 0
+/*0*/   
+/*0*/   "RangedAttack": 0,
+/*0*/   "ShootingRange": 0,
+/*0*/   "Ammo": 0,
+        }
+        },
+        {
+        "id": 1,//new
+        "name": ["Крепосной","Крестьянин"],
+        "Level": [1,1.15],//
+        "ai": [6,7],
+        "faction": ["Люди","Люди/Нейтралы"],
+        "growth": 25,
+        "place": ["Равнины","Лес"],
+        "short": ["кр0","кр1"],
+"stats":{
+/*30*/  "Life": 30,//-
+/*8*/   "Attack": 8,
+/*10*/  "CounterAttack": 10,
+/*0*/   "Defence": 0,
+/*0*/   "RangedDefence": 0,
+/*0*/   "Resist": 0,
+/*2/    "Speed": 2,//base
+/*16*/  "Stamina": 16,//-
+/*16*/  "Morale": 16,//-
+/*8*/   "Exp": 8,//-
+/*50*/  "ExpMod": 50,//-
+/*10*/  "GoldPrice": 10,//-
+/*0*/   "GemPrice": 0,
+/*1*/   "GoldPayment": 1,//-
+/*0*/   "GemPayment": 0
+/*0*/   
+/*0*/   "RangedAttack": 0,
+/*0*/   "ShootingRange": 0,
+/*0*/   "Ammo": 0,
+        }
+        },
+        {
+        "id": 2,//new
+        "name": ["Ополченец","Рекрут"],
+        "Level":[1.2,1.35]//new
+        "ai": [8,10],
+        "faction": ["Люди/Замок","Люди","Люди/Нейтралы"],
+        "growth": 15,//8
+        "place": ["Равнины","Лес"],
+        "short": ["опо","рек"],
+"stats":{
+/*30*/  "Life": 34,//4
+/*8*/   "Attack": [8,10],
+/*10*/  "CounterAttack": 10,
+/*0*/   "Defence": 1,//new,кр0,1
+/*0*/   "RangedDefence": 1,//кр0,1
+/*0*/   "Resist": 1,//new,кр0,1
+/*2/    "Speed": 2,//base
+/*16*/  "Stamina": 20,//кр0,4
+/*16*/  "Morale": 18,//кр0,2
+/*8*/   "Exp": 10,//2
+/*50*/  "ExpMod": 70,//кр0,20
+/*10*/  "GoldPrice": 15,//кр0,5
+/*0*/   "GemPrice": 0,
+/*1*/   "GoldPayment": 2,//base,кр0,2
+/*0*/   "GemPayment": 0
+/*0*/   
+/*0*/   "RangedAttack": 0,
+/*0*/   "ShootingRange": 0,
+/*0*/   "Ammo": 0,
+        }
+        },
+        {
+        "id": 3,//new
+        "name": ["Копейщик","Алебардщик"],
+        "Level": [1.4,1.6],//new
+        "ai": [12,14],
+        "faction": ["Люди/Замок","Люди","Люди/Нейтралы"],
+        "growth": 15,
+        "place": ["Равнины","Лес"],
+        "short": ["коп","але"],
+"stats":{
+/*30*/  "Life": 36,//опо,2
+/*8*/   "Attack": 12,
+/*10*/  "CounterAttack": 14,//опо,4
+/*0*/   "Defence": 2,//1
+/*0*/   "RangedDefence": 4,//опо,3
+/*0*/   "Resist": 2,//1
+/*2/    "Speed": 2,//base
+/*16*/  "Stamina": 20,
+/*16*/  "Morale": 20,//опо,2
+/*8*/   "Exp": 20,//10
+/*50*/  "ExpMod": 100,//опо,30
+/*10*/  "GoldPrice": 25,//опо,10
+/*0*/   "GemPrice": 0,
+/*1*/   "GoldPayment": 5,//опо,3
+/*0*/   "GemPayment": 0
+/*0*/   
+/*0*/   "RangedAttack": 12,//new,опо,12
+/*0*/   "ShootingRange": 2,//new,опо,1
+/*0*/   "Ammo": 1,//new,опо,1
+        }
+        },
+        {
+        "id": 3,//new
+        "name": ["Пехотинец","Мечник"],
+        "Level": [1.8,2.0],//new
+        "ai": ["15","17"],
+        "faction": ["Люди/Замок","Люди","Люди/Нейтралы"],
+        "growth": 6,
+        "place": ["Равнины","Лес"],
+        "short": ["пех","меч"],
+"stats":{
+/*30*/  "Life": 37,//коп,1
+/*8*/   "Attack": 14,//коп,2
+/*10*/  "CounterAttack": 14,
+/*0*/   "Defence": 6,//коп,4
+/*0*/   "RangedDefence": 11,//коп,7
+/*0*/   "Resist": 3,//коп,1
+/*2/    "Speed": 2,//base
+/*16*/  "Stamina": 20,
+/*16*/  "Morale": 20,
+/*8*/   "Exp": 40,//20
+/*50*/  "ExpMod": 170,//коп,70
+/*10*/  "GoldPrice": 80,//коп,55
+/*0*/   "GemPrice": 0,
+/*1*/   "GoldPayment": 16,//коп,11
+/*0*/   "GemPayment": 0
+/*0*/
+/*0*/   "RangedAttack": 0,//коп,-12
+/*0*/   "ShootingRange": 0,//коп,-2
+/*0*/   "Ammo": 0,//коп,-1
+        }
+        },
+
+
+
+
+
+}
